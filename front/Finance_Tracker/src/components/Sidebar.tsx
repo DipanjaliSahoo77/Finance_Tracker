@@ -12,6 +12,7 @@ const Sidebar: React.FC = () => {
       >
         Home
       </NavLink>
+
       <NavLink
         to="/transactions"
         className={({ isActive }) =>
@@ -19,6 +20,15 @@ const Sidebar: React.FC = () => {
         }
       >
         Transactions
+      </NavLink>
+
+      <NavLink
+        to="/budgets"
+        className={({ isActive }) =>
+          `p-2 rounded hover:bg-gray-200 ${isActive ? "bg-gray-200 font-bold" : ""}`
+        }
+      >
+        Budgets
       </NavLink>
     </div>
   );
